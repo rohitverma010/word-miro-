@@ -1,0 +1,1869 @@
+{
+  "title": "Comprehensive Technical Operation Manual",
+  "full_text": "Comprehensive Technical Operation Manual\nSection 1: Timeline [0m to 10m]\nStep 1: Navigate to Pay Bills\nFrom the top menu, click on 'Vendor' and then select 'Pay Bills' from the dropdown menu to open the payment processing screen.\n[Visual Reference Frame]:\nStep 2: Verify Check Date\nAt the bottom of the screen, ensure the 'Date' field is set to the current date.\n[Visual Reference Frame]:\nStep 3: Set Payment Status\nConfirm that the 'Status' dropdown is set to 'Check' and the 'To be printed' checkbox is selected. This ensures checks are generated for printing.\n[Visual Reference Frame]:\nStep 4: Select Bank Account\nFrom the 'Account' dropdown, choose the correct bank account for processing payments, such as 'Dollar Bank - WIRE ACCOUNT'. A 'Setting Default Payments' pop-up may appear; click 'OK' to proceed.\n[Visual Reference Frame]:\nStep 5: Adjust 'Check on or before' Date\nIn the upper left-hand corner, change the 'Check on or before' date to the desired cutoff for payments, typically the 15th of the month, to include all bills due up to that date.\n[Visual Reference Frame]:\nStep 6: Sort by Vendor\nClick on the 'Sort by' dropdown and select 'Vendor' to arrange the bills alphabetically by vendor name. If a warning appears, click 'OK'.\n[Visual Reference Frame]:\nStep 7: Select Vendors and Apply Credits\nReview the list of vendors. For each vendor you wish to pay, click the checkbox next to their name. If a vendor has available credits (indicated in the 'Number of Credits' and 'Total Credits Available' fields at the bottom right), click 'Set Credits' and then 'Done' in the pop-up to apply them against their bills.\n[Visual Reference Frame]:\nStep 8: Handle Voucher Space Errors (If Applicable)\nBe aware that if a vendor has too many checks to fit on a single stub, the system may generate an error indicating 'exceeded your voucher space'. In such cases, you may need to print a separate sheet to accompany the check.\n[Visual Reference Frame]:\nSection 2: Timeline [10m to 20m]\nStep 9: Verify Payment Details\nEnsure the correct date, payment method, and 'to be printed' status are selected for the bills.\n[Visual Reference Frame]:\nStep 10: Record Payment Number\nBefore printing, record the payment number (e.g., 499-230-78) as this number will be used for uploading to Dollar Bank.\n[Visual Reference Frame]:\nStep 11: Initiate Bill Payment\nClick on 'Pay Selected Bills' in the lower right-hand corner of the screen.\n[Visual Reference Frame]:\nStep 12: Wait for Processing\nAllow the system to process the payment, indicated by a 'Printing' dialog box showing progress.\n[Visual Reference Frame]:\nStep 13: Review Payment Summary\nAfter processing, a 'Payment Summary' window will appear, confirming the amount paid. From here, click 'Print Checks'.\n[Visual Reference Frame]:\nStep 14: Address Permission Error (if applicable)\nIf a 'Warning' dialog box appears regarding insufficient access, click 'OK' and attempt to print again. If the issue persists, logging out and back in may be necessary.\n[Visual Reference Frame]:\nStep 15: Locate Print Checks Option (if needed)\nIf the payment is lost from the 'Bill Pay' screen, navigate to 'File' > 'Print Forms' > 'Print Checks' to find it.\n[Visual Reference Frame]:\nStep 16: Select Checks for Test Print\nIn the 'Select Checks to Print' window, choose 'Select None' and then specifically select 'American Technologies' for a test print. Enter the first check number (e.g., 90000).\n[Visual Reference Frame]:\nStep 17: Print Test Check\nPlace plain paper in the printer for a test print and click 'OK' to proceed. Then click 'Print' in the 'Print Checks' window.\n[Visual Reference Frame]:\nStep 18: Confirm Test Print\nAfter printing, a 'Print Checks Confirmation' window will appear. Verify if the check printed correctly and if the signature is present. If the alignment is off or the signature is missing, adjustments may be needed.\n[Visual Reference Frame]:\nSection 3: Timeline [20m to 30m]\nStep 19: Confirm Scanned Check\nThe scanned check is reviewed and confirmed to be acceptable despite being slightly skewed.\n[Visual Reference Frame]:\nStep 20: Select All Checks for Confirmation\nOn the 'Post Checks - Confirmation' screen, click 'Select All' to confirm the checks.\n[Visual Reference Frame]:\nStep 21: Confirm Check Selection\nClick 'OK' on the 'Post Checks - Confirmation' screen after selecting all checks.\n[Visual Reference Frame]:\nStep 22: Navigate to Print Checks\nGo to 'File' and then select 'Print Checks' from the dropdown menu.\n[Visual Reference Frame]:\nStep 23: Select Specific Check to Print\nIn the 'Select Checks to Print' window, click 'Select None' and then re-select 'American Technology' to print only that check.\n[Visual Reference Frame]:\nStep 24: Initiate Printing\nClick 'Print' on the 'Print Checks' window to start the printing process.\n[Visual Reference Frame]:\nStep 25: Confirm Reprinting\nOn the 'Post Checks - Confirmation' screen, click 'Select All' and then 'OK' to confirm reprinting.\n[Visual Reference Frame]:\nStep 26: Navigate to Print Checks Again\nGo to 'File' and then select 'Print Checks' from the dropdown menu.\n[Visual Reference Frame]:\nStep 27: Select Specific Check for Reprint\nIn the 'Select Checks to Print' window, click 'Select None' and then re-select 'American Technology' for reprinting.\n[Visual Reference Frame]:\nStep 28: Confirm Check Selection for Reprint\nClick 'OK' on the 'Select Checks to Print' window.\n[Visual Reference Frame]:\nStep 29: Initiate Reprinting\nClick 'Print' on the 'Print Checks' window to start the reprinting process.\n[Visual Reference Frame]:\nStep 30: Confirm Successful Print\nClick 'OK' on the 'Post Checks - Confirmation' screen after successful printing.\n[Visual Reference Frame]:\nStep 31: Navigate to Print Checks for New Batch\nGo to 'File' and then select 'Print Checks' from the dropdown menu.\n[Visual Reference Frame]:\nStep 32: Enter First Check Number\nIn the 'Select Checks to Print' window, enter '90000' as the first check number.\n[Visual Reference Frame]:\nStep 33: Select Specific Check for Printing\nClick 'Select None' and then re-select 'American Technology' to print only that check.\n[Visual Reference Frame]:\nStep 34: Confirm Check Selection for Printing\nClick 'OK' on the 'Select Checks to Print' window.\n[Visual Reference Frame]:\nStep 35: Initiate Printing of Selected Check\nClick 'Print' on the 'Print Checks' window to start printing.\n[Visual Reference Frame]:\nStep 36: Confirm Final Print\nClick 'OK' on the 'Post Checks - Confirmation' screen after the final print.\n[Visual Reference Frame]:\nStep 37: Navigate to Print Checks for Final Review\nGo to 'File' and then select 'Print Checks' from the dropdown menu.\n[Visual Reference Frame]:\nStep 38: Select Specific Check for Final Print\nIn the 'Select Checks to Print' window, click 'Select None' and then re-select 'American Technology'.\n[Visual Reference Frame]:\nStep 39: Confirm Final Check Selection\nClick 'OK' on the 'Select Checks to Print' window.\n[Visual Reference Frame]:\nStep 40: Initiate Final Printing\nClick 'Print' on the 'Print Checks' window to complete the printing process.\n[Visual Reference Frame]:\nSection 4: Timeline [30m to 40m]\nStep 41: Confirm Printing Checks\nThe 'Printing' dialog box is displayed, showing 'Printing page 19'. This dialog persists for a while as the system processes the print job. After some time, the 'Printing' dialog disappears, and a 'Print Checks - Confirmation' dialog box appears, displaying two checks with their respective amounts. The user is prompted to confirm the checks to be mailed.\n[Visual Reference Frame]:\nStep 42: Acknowledge Check Printing\nThe user clicks the 'OK' button on the 'Print Checks - Confirmation' dialog box to acknowledge that the checks have been printed and are ready for mailing. The dialog box then closes.\n[Visual Reference Frame]:\nStep 43: Navigate to Reports Menu\nThe user moves the mouse cursor to the top menu bar and clicks on the 'Reports' menu item to open the dropdown menu.\n[Visual Reference Frame]:\nStep 44: Select Memorized Reports\nFrom the 'Reports' dropdown menu, the user navigates to and selects 'Memorized Reports'. This action opens a submenu with various memorized report categories.\n[Visual Reference Frame]:\nStep 45: Access Banking Reports\nWithin the 'Memorized Reports' submenu, the user navigates to and selects the 'Banking' category. This action expands another submenu listing banking-related reports.\n[Visual Reference Frame]:\nStep 46: Attempt to View 'Checks Written but Not Cleared' Report (First Attempt)\nThe user selects the 'Checks Written but Not Cleared' report from the 'Banking' submenu. A 'Warning' dialog box appears, stating: 'You have 'View' access under Custom Transaction Detail Reports to perform this action. Ask your QuickBooks administrator to grant you this permission.' The user clicks 'OK' to close the warning.\n[Visual Reference Frame]:\nStep 47: Log Out of QuickBooks\nThe QuickBooks application closes, and the desktop background becomes visible. This indicates that the user has logged out of the software.\n[Visual Reference Frame]:\nStep 48: Log In to QuickBooks\nThe user re-opens QuickBooks. A 'Welcome!' loading screen is displayed, followed by the 'QuickBooks Desktop Login' dialog. The user enters their username and password and clicks 'OK' to log back into the company file.\n[Visual Reference Frame]:\nStep 49: Attempt to View 'Checks Written but Not Cleared' Report (Second Attempt)\nAfter logging back in, the user again navigates to 'Reports' > 'Memorized Reports' > 'Banking' and selects 'Checks Written but Not Cleared'. The same 'Warning' dialog box appears, indicating a persistent permission issue. The user clicks 'OK' to close the warning.\n[Visual Reference Frame]:\nStep 50: Log Out of QuickBooks Again\nThe QuickBooks application closes once more, returning to the desktop background. This signifies another logout attempt.\n[Visual Reference Frame]:\nStep 51: Log In to QuickBooks Again\nThe user re-opens QuickBooks, goes through the 'Welcome!' loading screen, and enters their username and password in the 'QuickBooks Desktop Login' dialog. They click 'OK' to log in.\n[Visual Reference Frame]:\nStep 52: View 'Checks Written but Not Cleared' Report (Successful)\nAfter the second re-login, the user successfully navigates to 'Reports' > 'Memorized Reports' > 'Banking' and selects 'Checks Written but Not Cleared'. This time, the report loads and displays a list of checks.\n[Visual Reference Frame]:\nStep 53: Adjust Report Date Range\nThe user clicks on the 'To' date field in the report interface, opens the calendar, and selects 'June 5, 2024'. After selecting the date, the user clicks 'Refresh' to update the report with the new date range.\n[Visual Reference Frame]:\nSection 5: Timeline [40m to 50m]\nStep 54: Initial Report View and Date Check\nThe video begins with a report displayed, showing two entries and filtered for the date '06/05/2024'.\n[Visual Reference Frame]:\nStep 55: Attempt to Refresh Date Filter\nThe user clicks on the 'To' date field, opens the calendar, re-selects '06/05/2024', and clicks 'Refresh', but the report remains unchanged.\n[Visual Reference Frame]:\nStep 56: Remove 'Amount' Filter\nThe user clicks 'Hide Filters' to reveal the active filters and then removes the 'Amount: <= 0' filter by clicking the 'x' icon next to it.\n[Visual Reference Frame]:\nStep 57: Remove 'Multiple Accounts' Filter\nThe user removes the 'Account: Multiple accounts' filter by clicking the 'x' icon.\n[Visual Reference Frame]:\nStep 58: Remove 'Date' Filter\nThe user removes the 'Date: Custom' filter by clicking the 'x' icon.\n[Visual Reference Frame]:\nStep 59: Remove 'Transaction Type' Filter\nThe user removes the 'Transaction Type: All Transaction Types' filter by clicking the 'x' icon.\n[Visual Reference Frame]:\nStep 60: Address 'Printing' Warning (First Instance)\nA 'Printing' dialog box appears with a warning about accessing company and financial data. The user clicks 'OK' to acknowledge it.\n[Visual Reference Frame]:\nStep 61: Re-attempt Filter Removal and Address Warning (Second Instance)\nThe user clicks 'Hide Filters' again and removes the 'Transaction Type: All Transaction Types' filter. The 'Printing' dialog box reappears. After a long pause, the user clicks 'OK', and the application closes.\n[Visual Reference Frame]:\nStep 62: Re-launch QuickBooks and Log In\nThe user re-opens the QuickBooks Enterprise 2024 application from the desktop and logs in by entering their password and clicking 'OK'.\n[Visual Reference Frame]:\nStep 63: Navigate to Checks Report\nThe user navigates to the 'Reports' menu, selects 'Banking Reports', and then clicks on 'Checks' to open the report.\n[Visual Reference Frame]:\nStep 64: Apply 'All Accounts' Filter (Repeatedly)\nThe user repeatedly opens the 'Customize Report' dialog, navigates to the 'Filters' tab, selects 'All accounts' from the 'Account' dropdown, and clicks 'OK'. This action is performed multiple times, with the report updating after each application of the filter.\n[Visual Reference Frame]:\nSection 6: Timeline [50m to 60m]\nStep 65: Select 'All bank accounts'\nFrom the dropdown menu, select the option 'All bank accounts' to filter the report.\n[Visual Reference Frame]:\nStep 66: Confirm account selection\nClick 'OK' to apply the 'All bank accounts' filter to the report.\n[Visual Reference Frame]:\nStep 67: Memorize the report\nClick on 'Memorize Report' to save the current report settings for future use.\n[Visual Reference Frame]:\nStep 68: Replace existing memorized report\nIn the 'Memorize Report' dialog, choose to 'Replace' the original memorized report with the updated settings.\n[Visual Reference Frame]:\nStep 69: Confirm memorized report details\nClick 'OK' in the 'Memorize Report' dialog to finalize saving the report.\n[Visual Reference Frame]:\nStep 70: Share the report template\nEnter 'Dollar Bank Positive Pay' in the description field and click 'Share' to share the report template.\n[Visual Reference Frame]:\nStep 71: Close share template confirmation\nClick 'Close' on the 'Share Template' confirmation window.\n[Visual Reference Frame]:\nStep 72: Export report to Excel\nClick on the 'Excel' button, select 'Create New Worksheet', and then click 'Export' to transfer the report data into a new Excel workbook.\n[Visual Reference Frame]:\nStep 73: Delete column A in Excel\nRight-click on column A in the Excel sheet and select 'Delete' to remove it.\n[Visual Reference Frame]:\nStep 74: Delete column B in Excel\nRight-click on column B in the Excel sheet and select 'Delete' to remove it.\n[Visual Reference Frame]:\nStep 75: Delete blank row in Excel\nRight-click on the blank row (now row 19) in the Excel sheet and select 'Delete' to remove it.\n[Visual Reference Frame]:\nStep 76: Delete total row in Excel\nRight-click on the total row at the bottom of the Excel sheet and select 'Delete' to remove it.\n[Visual Reference Frame]:\nStep 77: Initiate 'Save As' for Excel file\nGo to 'File' and select 'Save As' to choose a location and name for the Excel file.\n[Visual Reference Frame]:\nStep 78: Browse for save location\nClick 'Browse' to navigate to the desired folder to save the Excel file.\n[Visual Reference Frame]:\nStep 79: Create new 'Positive Pay' folder\nRight-click in the public drive, select 'New' -> 'Folder', and name it 'Positive Pay'.\n[Visual Reference Frame]:\nStep 80: Save Excel file with name\nOpen the newly created 'Positive Pay' folder, name the file 'Amy Coefler Positive Pay', and click 'Save'.\n[Visual Reference Frame]:\nStep 81: Confirm Excel save warning\nClick 'OK' on the Microsoft Excel warning dialog that appears after saving.\n[Visual Reference Frame]:\nStep 82: Adjust report date filter\nChange the 'To' date in the report filter to June 22nd to update the displayed data.\nStep 83: Confirm next meeting time\nConfirm the next meeting will be held at 1:30 PM on the 12th.",
+  "sections": [
+    {
+      "id": "section-1",
+      "title": "Workflow",
+      "order": 1,
+      "body": [
+        "Comprehensive Technical Operation Manual"
+      ],
+      "steps": []
+    },
+    {
+      "id": "section-2",
+      "title": "Section 1: Timeline [0m to 10m]",
+      "order": 2,
+      "body": [
+        "From the top menu, click on 'Vendor' and then select 'Pay Bills' from the dropdown menu to open the payment processing screen.",
+        "[Visual Reference Frame]:",
+        "At the bottom of the screen, ensure the 'Date' field is set to the current date.",
+        "[Visual Reference Frame]:",
+        "Confirm that the 'Status' dropdown is set to 'Check' and the 'To be printed' checkbox is selected. This ensures checks are generated for printing.",
+        "[Visual Reference Frame]:",
+        "From the 'Account' dropdown, choose the correct bank account for processing payments, such as 'Dollar Bank - WIRE ACCOUNT'. A 'Setting Default Payments' pop-up may appear; click 'OK' to proceed.",
+        "[Visual Reference Frame]:",
+        "In the upper left-hand corner, change the 'Check on or before' date to the desired cutoff for payments, typically the 15th of the month, to include all bills due up to that date.",
+        "[Visual Reference Frame]:",
+        "Click on the 'Sort by' dropdown and select 'Vendor' to arrange the bills alphabetically by vendor name. If a warning appears, click 'OK'.",
+        "[Visual Reference Frame]:",
+        "Review the list of vendors. For each vendor you wish to pay, click the checkbox next to their name. If a vendor has available credits (indicated in the 'Number of Credits' and 'Total Credits Available' fields at the bottom right), click 'Set Credits' and then 'Done' in the pop-up to apply them against their bills.",
+        "[Visual Reference Frame]:",
+        "Be aware that if a vendor has too many checks to fit on a single stub, the system may generate an error indicating 'exceeded your voucher space'. In such cases, you may need to print a separate sheet to accompany the check.",
+        "[Visual Reference Frame]:"
+      ],
+      "steps": [
+        {
+          "id": "step-1",
+          "title": "Navigate to Pay Bills",
+          "text": "Step 1: Navigate to Pay Bills",
+          "order": 1,
+          "images": [
+            {
+              "filename": "rId9_88e8db3029e3.png",
+              "path": "D:\\miro flow\\images\\rId9_88e8db3029e3.png",
+              "content_type": "image/png",
+              "sha256": "88e8db3029e323f5c44ed0e43d4276e2ac1f303080137ed2c769c028a65d13f1"
+            }
+          ]
+        },
+        {
+          "id": "step-2",
+          "title": "Verify Check Date",
+          "text": "Step 2: Verify Check Date",
+          "order": 2,
+          "images": [
+            {
+              "filename": "rId10_11418021b177.png",
+              "path": "D:\\miro flow\\images\\rId10_11418021b177.png",
+              "content_type": "image/png",
+              "sha256": "11418021b1773e59ece0c05f9c928833cbe8184d5a58d4987f57cc9f4c661212"
+            }
+          ]
+        },
+        {
+          "id": "step-3",
+          "title": "Set Payment Status",
+          "text": "Step 3: Set Payment Status",
+          "order": 3,
+          "images": [
+            {
+              "filename": "rId11_c93483b37678.png",
+              "path": "D:\\miro flow\\images\\rId11_c93483b37678.png",
+              "content_type": "image/png",
+              "sha256": "c93483b3767807165abaa034dd6eb752211d9ab7758cc848359f6e2d8faefcd4"
+            }
+          ]
+        },
+        {
+          "id": "step-4",
+          "title": "Select Bank Account",
+          "text": "Step 4: Select Bank Account",
+          "order": 4,
+          "images": [
+            {
+              "filename": "rId12_329b4efbce15.png",
+              "path": "D:\\miro flow\\images\\rId12_329b4efbce15.png",
+              "content_type": "image/png",
+              "sha256": "329b4efbce15c8d5fef7db64b8ee25660e9ddc309a300029d7f15f22f586e27a"
+            }
+          ]
+        },
+        {
+          "id": "step-5",
+          "title": "Adjust 'Check on or before' Date",
+          "text": "Step 5: Adjust 'Check on or before' Date",
+          "order": 5,
+          "images": [
+            {
+              "filename": "rId13_9c27103385a5.png",
+              "path": "D:\\miro flow\\images\\rId13_9c27103385a5.png",
+              "content_type": "image/png",
+              "sha256": "9c27103385a5d2498357addec6235fe4b0c3c3062721fc9dc12ba975210961f3"
+            }
+          ]
+        },
+        {
+          "id": "step-6",
+          "title": "Sort by Vendor",
+          "text": "Step 6: Sort by Vendor",
+          "order": 6,
+          "images": [
+            {
+              "filename": "rId14_33f9d32198c0.png",
+              "path": "D:\\miro flow\\images\\rId14_33f9d32198c0.png",
+              "content_type": "image/png",
+              "sha256": "33f9d32198c0cb9048321428da3631927269d3218b033f485bcf203ac635f9a0"
+            }
+          ]
+        },
+        {
+          "id": "step-7",
+          "title": "Select Vendors and Apply Credits",
+          "text": "Step 7: Select Vendors and Apply Credits",
+          "order": 7,
+          "images": [
+            {
+              "filename": "rId15_d81ccaaebcd0.png",
+              "path": "D:\\miro flow\\images\\rId15_d81ccaaebcd0.png",
+              "content_type": "image/png",
+              "sha256": "d81ccaaebcd0d6e1a32dd6fc7b0b69b49f614d9c47b2d411798b6ecded068e54"
+            }
+          ]
+        },
+        {
+          "id": "step-8",
+          "title": "Handle Voucher Space Errors (If Applicable)",
+          "text": "Step 8: Handle Voucher Space Errors (If Applicable)",
+          "order": 8,
+          "images": [
+            {
+              "filename": "rId16_9d16ad214bdb.png",
+              "path": "D:\\miro flow\\images\\rId16_9d16ad214bdb.png",
+              "content_type": "image/png",
+              "sha256": "9d16ad214bdb8ba7871c20088f4183b068325ebb4724ab53e4b1b56a6f96a38b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "Section 2: Timeline [10m to 20m]",
+      "order": 3,
+      "body": [
+        "Ensure the correct date, payment method, and 'to be printed' status are selected for the bills.",
+        "[Visual Reference Frame]:",
+        "Before printing, record the payment number (e.g., 499-230-78) as this number will be used for uploading to Dollar Bank.",
+        "[Visual Reference Frame]:",
+        "Click on 'Pay Selected Bills' in the lower right-hand corner of the screen.",
+        "[Visual Reference Frame]:",
+        "Allow the system to process the payment, indicated by a 'Printing' dialog box showing progress.",
+        "[Visual Reference Frame]:",
+        "After processing, a 'Payment Summary' window will appear, confirming the amount paid. From here, click 'Print Checks'.",
+        "[Visual Reference Frame]:",
+        "If a 'Warning' dialog box appears regarding insufficient access, click 'OK' and attempt to print again. If the issue persists, logging out and back in may be necessary.",
+        "[Visual Reference Frame]:",
+        "If the payment is lost from the 'Bill Pay' screen, navigate to 'File' > 'Print Forms' > 'Print Checks' to find it.",
+        "[Visual Reference Frame]:",
+        "In the 'Select Checks to Print' window, choose 'Select None' and then specifically select 'American Technologies' for a test print. Enter the first check number (e.g., 90000).",
+        "[Visual Reference Frame]:",
+        "Place plain paper in the printer for a test print and click 'OK' to proceed. Then click 'Print' in the 'Print Checks' window.",
+        "[Visual Reference Frame]:",
+        "After printing, a 'Print Checks Confirmation' window will appear. Verify if the check printed correctly and if the signature is present. If the alignment is off or the signature is missing, adjustments may be needed.",
+        "[Visual Reference Frame]:"
+      ],
+      "steps": [
+        {
+          "id": "step-9",
+          "title": "Verify Payment Details",
+          "text": "Step 9: Verify Payment Details",
+          "order": 9,
+          "images": [
+            {
+              "filename": "rId17_62d822376004.png",
+              "path": "D:\\miro flow\\images\\rId17_62d822376004.png",
+              "content_type": "image/png",
+              "sha256": "62d8223760043d466f63e04db6974a298e60308c45a154e6590d91f963a0bd84"
+            }
+          ]
+        },
+        {
+          "id": "step-10",
+          "title": "Record Payment Number",
+          "text": "Step 10: Record Payment Number",
+          "order": 10,
+          "images": [
+            {
+              "filename": "rId18_755dd74da0a2.png",
+              "path": "D:\\miro flow\\images\\rId18_755dd74da0a2.png",
+              "content_type": "image/png",
+              "sha256": "755dd74da0a2946bcdcc1fb791562a9d07b09cf40ad8614a9b15d4d3146df365"
+            }
+          ]
+        },
+        {
+          "id": "step-11",
+          "title": "Initiate Bill Payment",
+          "text": "Step 11: Initiate Bill Payment",
+          "order": 11,
+          "images": [
+            {
+              "filename": "rId19_335f59169bd0.png",
+              "path": "D:\\miro flow\\images\\rId19_335f59169bd0.png",
+              "content_type": "image/png",
+              "sha256": "335f59169bd05b4756387830bba54e09947b616df36ed621aae0ddf486cc5884"
+            }
+          ]
+        },
+        {
+          "id": "step-12",
+          "title": "Wait for Processing",
+          "text": "Step 12: Wait for Processing",
+          "order": 12,
+          "images": [
+            {
+              "filename": "rId20_96500fc43799.png",
+              "path": "D:\\miro flow\\images\\rId20_96500fc43799.png",
+              "content_type": "image/png",
+              "sha256": "96500fc437990e6003c83ed2d0541c4e5a4281166a78a7c04dfb6f4b8b23874d"
+            }
+          ]
+        },
+        {
+          "id": "step-13",
+          "title": "Review Payment Summary",
+          "text": "Step 13: Review Payment Summary",
+          "order": 13,
+          "images": [
+            {
+              "filename": "rId21_31eef4236f7e.png",
+              "path": "D:\\miro flow\\images\\rId21_31eef4236f7e.png",
+              "content_type": "image/png",
+              "sha256": "31eef4236f7e2a42e00a3d16c2b782b1d62a4d2314c387f3710cea9eb31973fe"
+            }
+          ]
+        },
+        {
+          "id": "step-14",
+          "title": "Address Permission Error (if applicable)",
+          "text": "Step 14: Address Permission Error (if applicable)",
+          "order": 14,
+          "images": [
+            {
+              "filename": "rId22_9d08f6176a7a.png",
+              "path": "D:\\miro flow\\images\\rId22_9d08f6176a7a.png",
+              "content_type": "image/png",
+              "sha256": "9d08f6176a7a8fb4bcef241ba61f123fe93854f222eb970ff7ee40a915c3d35b"
+            }
+          ]
+        },
+        {
+          "id": "step-15",
+          "title": "Locate Print Checks Option (if needed)",
+          "text": "Step 15: Locate Print Checks Option (if needed)",
+          "order": 15,
+          "images": [
+            {
+              "filename": "rId23_df2b1152a186.png",
+              "path": "D:\\miro flow\\images\\rId23_df2b1152a186.png",
+              "content_type": "image/png",
+              "sha256": "df2b1152a186a41eb20dd067d447fb2cd56cec31808b996d00421d9e1ec099d9"
+            }
+          ]
+        },
+        {
+          "id": "step-16",
+          "title": "Select Checks for Test Print",
+          "text": "Step 16: Select Checks for Test Print",
+          "order": 16,
+          "images": [
+            {
+              "filename": "rId24_9eb95d21581e.png",
+              "path": "D:\\miro flow\\images\\rId24_9eb95d21581e.png",
+              "content_type": "image/png",
+              "sha256": "9eb95d21581e1d2b3482cbd4800b412a93b113adf0f45a359d557ab3efe53481"
+            }
+          ]
+        },
+        {
+          "id": "step-17",
+          "title": "Print Test Check",
+          "text": "Step 17: Print Test Check",
+          "order": 17,
+          "images": [
+            {
+              "filename": "rId25_ae08f1b2d0cd.png",
+              "path": "D:\\miro flow\\images\\rId25_ae08f1b2d0cd.png",
+              "content_type": "image/png",
+              "sha256": "ae08f1b2d0cdc1bb7ef7be840763428bd9591a1f99bdd2ffeb49e6bfac936059"
+            }
+          ]
+        },
+        {
+          "id": "step-18",
+          "title": "Confirm Test Print",
+          "text": "Step 18: Confirm Test Print",
+          "order": 18,
+          "images": [
+            {
+              "filename": "rId26_95aaa268a4d5.png",
+              "path": "D:\\miro flow\\images\\rId26_95aaa268a4d5.png",
+              "content_type": "image/png",
+              "sha256": "95aaa268a4d5a4f82234e0ac38fcb19219016c340ca587b03029863d60a195fe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "Section 3: Timeline [20m to 30m]",
+      "order": 4,
+      "body": [
+        "The scanned check is reviewed and confirmed to be acceptable despite being slightly skewed.",
+        "[Visual Reference Frame]:",
+        "On the 'Post Checks - Confirmation' screen, click 'Select All' to confirm the checks.",
+        "[Visual Reference Frame]:",
+        "Click 'OK' on the 'Post Checks - Confirmation' screen after selecting all checks.",
+        "[Visual Reference Frame]:",
+        "Go to 'File' and then select 'Print Checks' from the dropdown menu.",
+        "[Visual Reference Frame]:",
+        "In the 'Select Checks to Print' window, click 'Select None' and then re-select 'American Technology' to print only that check.",
+        "[Visual Reference Frame]:",
+        "Click 'Print' on the 'Print Checks' window to start the printing process.",
+        "[Visual Reference Frame]:",
+        "On the 'Post Checks - Confirmation' screen, click 'Select All' and then 'OK' to confirm reprinting.",
+        "[Visual Reference Frame]:",
+        "Go to 'File' and then select 'Print Checks' from the dropdown menu.",
+        "[Visual Reference Frame]:",
+        "In the 'Select Checks to Print' window, click 'Select None' and then re-select 'American Technology' for reprinting.",
+        "[Visual Reference Frame]:",
+        "Click 'OK' on the 'Select Checks to Print' window.",
+        "[Visual Reference Frame]:",
+        "Click 'Print' on the 'Print Checks' window to start the reprinting process.",
+        "[Visual Reference Frame]:",
+        "Click 'OK' on the 'Post Checks - Confirmation' screen after successful printing.",
+        "[Visual Reference Frame]:",
+        "Go to 'File' and then select 'Print Checks' from the dropdown menu.",
+        "[Visual Reference Frame]:",
+        "In the 'Select Checks to Print' window, enter '90000' as the first check number.",
+        "[Visual Reference Frame]:",
+        "Click 'Select None' and then re-select 'American Technology' to print only that check.",
+        "[Visual Reference Frame]:",
+        "Click 'OK' on the 'Select Checks to Print' window.",
+        "[Visual Reference Frame]:",
+        "Click 'Print' on the 'Print Checks' window to start printing.",
+        "[Visual Reference Frame]:",
+        "Click 'OK' on the 'Post Checks - Confirmation' screen after the final print.",
+        "[Visual Reference Frame]:",
+        "Go to 'File' and then select 'Print Checks' from the dropdown menu.",
+        "[Visual Reference Frame]:",
+        "In the 'Select Checks to Print' window, click 'Select None' and then re-select 'American Technology'.",
+        "[Visual Reference Frame]:",
+        "Click 'OK' on the 'Select Checks to Print' window.",
+        "[Visual Reference Frame]:",
+        "Click 'Print' on the 'Print Checks' window to complete the printing process.",
+        "[Visual Reference Frame]:"
+      ],
+      "steps": [
+        {
+          "id": "step-19",
+          "title": "Confirm Scanned Check",
+          "text": "Step 19: Confirm Scanned Check",
+          "order": 19,
+          "images": [
+            {
+              "filename": "rId27_a221e2b80a8c.png",
+              "path": "D:\\miro flow\\images\\rId27_a221e2b80a8c.png",
+              "content_type": "image/png",
+              "sha256": "a221e2b80a8c00bfb36941b29bdb71770937375131f2e757cc9642f682edb311"
+            }
+          ]
+        },
+        {
+          "id": "step-20",
+          "title": "Select All Checks for Confirmation",
+          "text": "Step 20: Select All Checks for Confirmation",
+          "order": 20,
+          "images": [
+            {
+              "filename": "rId28_31eabbe69ba8.png",
+              "path": "D:\\miro flow\\images\\rId28_31eabbe69ba8.png",
+              "content_type": "image/png",
+              "sha256": "31eabbe69ba8bc597bb243cb3bda79287f8ec34635676d86d79f53c71c6dfc57"
+            }
+          ]
+        },
+        {
+          "id": "step-21",
+          "title": "Confirm Check Selection",
+          "text": "Step 21: Confirm Check Selection",
+          "order": 21,
+          "images": [
+            {
+              "filename": "rId29_043c5ea14192.png",
+              "path": "D:\\miro flow\\images\\rId29_043c5ea14192.png",
+              "content_type": "image/png",
+              "sha256": "043c5ea14192ccc86e6cc3a3e356009791422ad06940ba9d04bb0528feaf29bf"
+            }
+          ]
+        },
+        {
+          "id": "step-22",
+          "title": "Navigate to Print Checks",
+          "text": "Step 22: Navigate to Print Checks",
+          "order": 22,
+          "images": [
+            {
+              "filename": "rId30_fe4fbe40a5c5.png",
+              "path": "D:\\miro flow\\images\\rId30_fe4fbe40a5c5.png",
+              "content_type": "image/png",
+              "sha256": "fe4fbe40a5c594e48456315f7a6dc934b9fd84123dc971c5e488ff351d18be27"
+            }
+          ]
+        },
+        {
+          "id": "step-23",
+          "title": "Select Specific Check to Print",
+          "text": "Step 23: Select Specific Check to Print",
+          "order": 23,
+          "images": [
+            {
+              "filename": "rId31_1720fc2f088d.png",
+              "path": "D:\\miro flow\\images\\rId31_1720fc2f088d.png",
+              "content_type": "image/png",
+              "sha256": "1720fc2f088d539d47e525dec99aa6dc82cc783e19fa502aff3236b805718c6c"
+            }
+          ]
+        },
+        {
+          "id": "step-24",
+          "title": "Initiate Printing",
+          "text": "Step 24: Initiate Printing",
+          "order": 24,
+          "images": [
+            {
+              "filename": "rId32_f05505955e71.png",
+              "path": "D:\\miro flow\\images\\rId32_f05505955e71.png",
+              "content_type": "image/png",
+              "sha256": "f05505955e71c740e63b1ff0d189d5e47a7f347233530de1afcb4847dee761f7"
+            }
+          ]
+        },
+        {
+          "id": "step-25",
+          "title": "Confirm Reprinting",
+          "text": "Step 25: Confirm Reprinting",
+          "order": 25,
+          "images": [
+            {
+              "filename": "rId33_b04bd6c276ce.png",
+              "path": "D:\\miro flow\\images\\rId33_b04bd6c276ce.png",
+              "content_type": "image/png",
+              "sha256": "b04bd6c276ce312f1d47f07a8034588b25a5a61950c3f9f71ca5ca2d094b80ef"
+            }
+          ]
+        },
+        {
+          "id": "step-26",
+          "title": "Navigate to Print Checks Again",
+          "text": "Step 26: Navigate to Print Checks Again",
+          "order": 26,
+          "images": [
+            {
+              "filename": "rId34_a1c9cccf22d8.png",
+              "path": "D:\\miro flow\\images\\rId34_a1c9cccf22d8.png",
+              "content_type": "image/png",
+              "sha256": "a1c9cccf22d820b8e566612bf0621ef40190f47261583d3d8cf706815b78fd72"
+            }
+          ]
+        },
+        {
+          "id": "step-27",
+          "title": "Select Specific Check for Reprint",
+          "text": "Step 27: Select Specific Check for Reprint",
+          "order": 27,
+          "images": [
+            {
+              "filename": "rId35_c71b96521014.png",
+              "path": "D:\\miro flow\\images\\rId35_c71b96521014.png",
+              "content_type": "image/png",
+              "sha256": "c71b9652101422aefcd0cd5dd3d5a64f054965417f8787eb648606a59b1980de"
+            }
+          ]
+        },
+        {
+          "id": "step-28",
+          "title": "Confirm Check Selection for Reprint",
+          "text": "Step 28: Confirm Check Selection for Reprint",
+          "order": 28,
+          "images": [
+            {
+              "filename": "rId36_96e559220046.png",
+              "path": "D:\\miro flow\\images\\rId36_96e559220046.png",
+              "content_type": "image/png",
+              "sha256": "96e55922004627b103f153f5ecfa60e7be0d251b6df545ca46fb23a1c31376dc"
+            }
+          ]
+        },
+        {
+          "id": "step-29",
+          "title": "Initiate Reprinting",
+          "text": "Step 29: Initiate Reprinting",
+          "order": 29,
+          "images": [
+            {
+              "filename": "rId37_3071e8db081b.png",
+              "path": "D:\\miro flow\\images\\rId37_3071e8db081b.png",
+              "content_type": "image/png",
+              "sha256": "3071e8db081b640c570b2cc21aa1a6c36c29070ce60800c9ad3b82ec97cb92ad"
+            }
+          ]
+        },
+        {
+          "id": "step-30",
+          "title": "Confirm Successful Print",
+          "text": "Step 30: Confirm Successful Print",
+          "order": 30,
+          "images": [
+            {
+              "filename": "rId38_b9451c4e396e.png",
+              "path": "D:\\miro flow\\images\\rId38_b9451c4e396e.png",
+              "content_type": "image/png",
+              "sha256": "b9451c4e396ee2294e398a3897f647de4fdc2a6b1ad1ccefbf3c5cb55a4c19ea"
+            }
+          ]
+        },
+        {
+          "id": "step-31",
+          "title": "Navigate to Print Checks for New Batch",
+          "text": "Step 31: Navigate to Print Checks for New Batch",
+          "order": 31,
+          "images": [
+            {
+              "filename": "rId39_4b891f4e71b0.png",
+              "path": "D:\\miro flow\\images\\rId39_4b891f4e71b0.png",
+              "content_type": "image/png",
+              "sha256": "4b891f4e71b062429ab635f949252dbe117e340526f5f9cb901eec1515020501"
+            }
+          ]
+        },
+        {
+          "id": "step-32",
+          "title": "Enter First Check Number",
+          "text": "Step 32: Enter First Check Number",
+          "order": 32,
+          "images": [
+            {
+              "filename": "rId40_4b728fc584de.png",
+              "path": "D:\\miro flow\\images\\rId40_4b728fc584de.png",
+              "content_type": "image/png",
+              "sha256": "4b728fc584defb74ad8201a2353c08226a63895c2ffcac00cf96afbb06b818d6"
+            }
+          ]
+        },
+        {
+          "id": "step-33",
+          "title": "Select Specific Check for Printing",
+          "text": "Step 33: Select Specific Check for Printing",
+          "order": 33,
+          "images": [
+            {
+              "filename": "rId41_db395ee39d15.png",
+              "path": "D:\\miro flow\\images\\rId41_db395ee39d15.png",
+              "content_type": "image/png",
+              "sha256": "db395ee39d150556171c79bc31383aa88824b735d4c4f0f0501c5cced3d26f1b"
+            }
+          ]
+        },
+        {
+          "id": "step-34",
+          "title": "Confirm Check Selection for Printing",
+          "text": "Step 34: Confirm Check Selection for Printing",
+          "order": 34,
+          "images": [
+            {
+              "filename": "rId42_6f1de6344e80.png",
+              "path": "D:\\miro flow\\images\\rId42_6f1de6344e80.png",
+              "content_type": "image/png",
+              "sha256": "6f1de6344e80480f9b582a22e650b79c8fe27e78e3c9211af45dc5881e37c192"
+            }
+          ]
+        },
+        {
+          "id": "step-35",
+          "title": "Initiate Printing of Selected Check",
+          "text": "Step 35: Initiate Printing of Selected Check",
+          "order": 35,
+          "images": [
+            {
+              "filename": "rId43_d8ea31285724.png",
+              "path": "D:\\miro flow\\images\\rId43_d8ea31285724.png",
+              "content_type": "image/png",
+              "sha256": "d8ea312857244617ca1ad9d477d54ba608dc04e7341ea19b41e4e348710a1577"
+            }
+          ]
+        },
+        {
+          "id": "step-36",
+          "title": "Confirm Final Print",
+          "text": "Step 36: Confirm Final Print",
+          "order": 36,
+          "images": [
+            {
+              "filename": "rId44_336042f40288.png",
+              "path": "D:\\miro flow\\images\\rId44_336042f40288.png",
+              "content_type": "image/png",
+              "sha256": "336042f4028836cc9a973b92c5a0595faf3923d1a4de436f24a45e0bd48e08b0"
+            }
+          ]
+        },
+        {
+          "id": "step-37",
+          "title": "Navigate to Print Checks for Final Review",
+          "text": "Step 37: Navigate to Print Checks for Final Review",
+          "order": 37,
+          "images": [
+            {
+              "filename": "rId45_10ec7e4944e1.png",
+              "path": "D:\\miro flow\\images\\rId45_10ec7e4944e1.png",
+              "content_type": "image/png",
+              "sha256": "10ec7e4944e1469aec6f37cc65aed8e748765203fe2bd690dd1f845a0e3709be"
+            }
+          ]
+        },
+        {
+          "id": "step-38",
+          "title": "Select Specific Check for Final Print",
+          "text": "Step 38: Select Specific Check for Final Print",
+          "order": 38,
+          "images": [
+            {
+              "filename": "rId46_eeb79909cda3.png",
+              "path": "D:\\miro flow\\images\\rId46_eeb79909cda3.png",
+              "content_type": "image/png",
+              "sha256": "eeb79909cda3649a95969e4ced540fa016cee9d005b979a024c6b177e221dd01"
+            }
+          ]
+        },
+        {
+          "id": "step-39",
+          "title": "Confirm Final Check Selection",
+          "text": "Step 39: Confirm Final Check Selection",
+          "order": 39,
+          "images": [
+            {
+              "filename": "rId47_32e199c73615.png",
+              "path": "D:\\miro flow\\images\\rId47_32e199c73615.png",
+              "content_type": "image/png",
+              "sha256": "32e199c73615bd445310850980d436a01228769ad2ef406b99d666a82aa12270"
+            }
+          ]
+        },
+        {
+          "id": "step-40",
+          "title": "Initiate Final Printing",
+          "text": "Step 40: Initiate Final Printing",
+          "order": 40,
+          "images": [
+            {
+              "filename": "rId48_f199dff58072.png",
+              "path": "D:\\miro flow\\images\\rId48_f199dff58072.png",
+              "content_type": "image/png",
+              "sha256": "f199dff58072fbd3747780da7797d8a901a4e651bfa941447a52132a6f423898"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "Section 4: Timeline [30m to 40m]",
+      "order": 5,
+      "body": [
+        "The 'Printing' dialog box is displayed, showing 'Printing page 19'. This dialog persists for a while as the system processes the print job. After some time, the 'Printing' dialog disappears, and a 'Print Checks - Confirmation' dialog box appears, displaying two checks with their respective amounts. The user is prompted to confirm the checks to be mailed.",
+        "[Visual Reference Frame]:",
+        "The user clicks the 'OK' button on the 'Print Checks - Confirmation' dialog box to acknowledge that the checks have been printed and are ready for mailing. The dialog box then closes.",
+        "[Visual Reference Frame]:",
+        "The user moves the mouse cursor to the top menu bar and clicks on the 'Reports' menu item to open the dropdown menu.",
+        "[Visual Reference Frame]:",
+        "From the 'Reports' dropdown menu, the user navigates to and selects 'Memorized Reports'. This action opens a submenu with various memorized report categories.",
+        "[Visual Reference Frame]:",
+        "Within the 'Memorized Reports' submenu, the user navigates to and selects the 'Banking' category. This action expands another submenu listing banking-related reports.",
+        "[Visual Reference Frame]:",
+        "The user selects the 'Checks Written but Not Cleared' report from the 'Banking' submenu. A 'Warning' dialog box appears, stating: 'You have 'View' access under Custom Transaction Detail Reports to perform this action. Ask your QuickBooks administrator to grant you this permission.' The user clicks 'OK' to close the warning.",
+        "[Visual Reference Frame]:",
+        "The QuickBooks application closes, and the desktop background becomes visible. This indicates that the user has logged out of the software.",
+        "[Visual Reference Frame]:",
+        "The user re-opens QuickBooks. A 'Welcome!' loading screen is displayed, followed by the 'QuickBooks Desktop Login' dialog. The user enters their username and password and clicks 'OK' to log back into the company file.",
+        "[Visual Reference Frame]:",
+        "After logging back in, the user again navigates to 'Reports' > 'Memorized Reports' > 'Banking' and selects 'Checks Written but Not Cleared'. The same 'Warning' dialog box appears, indicating a persistent permission issue. The user clicks 'OK' to close the warning.",
+        "[Visual Reference Frame]:",
+        "The QuickBooks application closes once more, returning to the desktop background. This signifies another logout attempt.",
+        "[Visual Reference Frame]:",
+        "The user re-opens QuickBooks, goes through the 'Welcome!' loading screen, and enters their username and password in the 'QuickBooks Desktop Login' dialog. They click 'OK' to log in.",
+        "[Visual Reference Frame]:",
+        "After the second re-login, the user successfully navigates to 'Reports' > 'Memorized Reports' > 'Banking' and selects 'Checks Written but Not Cleared'. This time, the report loads and displays a list of checks.",
+        "[Visual Reference Frame]:",
+        "The user clicks on the 'To' date field in the report interface, opens the calendar, and selects 'June 5, 2024'. After selecting the date, the user clicks 'Refresh' to update the report with the new date range.",
+        "[Visual Reference Frame]:"
+      ],
+      "steps": [
+        {
+          "id": "step-41",
+          "title": "Confirm Printing Checks",
+          "text": "Step 41: Confirm Printing Checks",
+          "order": 41,
+          "images": [
+            {
+              "filename": "rId49_44eff13934f5.png",
+              "path": "D:\\miro flow\\images\\rId49_44eff13934f5.png",
+              "content_type": "image/png",
+              "sha256": "44eff13934f57b331877394f30c6b43bd1159824e70841a2b389bf7b4d53b5af"
+            }
+          ]
+        },
+        {
+          "id": "step-42",
+          "title": "Acknowledge Check Printing",
+          "text": "Step 42: Acknowledge Check Printing",
+          "order": 42,
+          "images": [
+            {
+              "filename": "rId50_6d635ac4997d.png",
+              "path": "D:\\miro flow\\images\\rId50_6d635ac4997d.png",
+              "content_type": "image/png",
+              "sha256": "6d635ac4997d2a575b7636e3d7ef081fdf042efabb1b9ff032577140752346ab"
+            }
+          ]
+        },
+        {
+          "id": "step-43",
+          "title": "Navigate to Reports Menu",
+          "text": "Step 43: Navigate to Reports Menu",
+          "order": 43,
+          "images": [
+            {
+              "filename": "rId51_4d4b3cae9a4e.png",
+              "path": "D:\\miro flow\\images\\rId51_4d4b3cae9a4e.png",
+              "content_type": "image/png",
+              "sha256": "4d4b3cae9a4e308d3754cf4b377c145687f54fcea489db0bc0c3688d9b6acd5d"
+            }
+          ]
+        },
+        {
+          "id": "step-44",
+          "title": "Select Memorized Reports",
+          "text": "Step 44: Select Memorized Reports",
+          "order": 44,
+          "images": [
+            {
+              "filename": "rId52_5bec69d8b10c.png",
+              "path": "D:\\miro flow\\images\\rId52_5bec69d8b10c.png",
+              "content_type": "image/png",
+              "sha256": "5bec69d8b10c615901c076bc5119c08f0a70a77e6c12e98411e9cadd3946c9f1"
+            }
+          ]
+        },
+        {
+          "id": "step-45",
+          "title": "Access Banking Reports",
+          "text": "Step 45: Access Banking Reports",
+          "order": 45,
+          "images": [
+            {
+              "filename": "rId53_36bb4aa99e44.png",
+              "path": "D:\\miro flow\\images\\rId53_36bb4aa99e44.png",
+              "content_type": "image/png",
+              "sha256": "36bb4aa99e44a8f8207fc19ebce6f9bdfd9993ff74519ec68c7e603143db9045"
+            }
+          ]
+        },
+        {
+          "id": "step-46",
+          "title": "Attempt to View 'Checks Written but Not Cleared' Report (First Attempt)",
+          "text": "Step 46: Attempt to View 'Checks Written but Not Cleared' Report (First Attempt)",
+          "order": 46,
+          "images": [
+            {
+              "filename": "rId54_fa10dccee846.png",
+              "path": "D:\\miro flow\\images\\rId54_fa10dccee846.png",
+              "content_type": "image/png",
+              "sha256": "fa10dccee8461acd40e98fb5d53804c07320d1aadbb8118a169606bca210e6df"
+            }
+          ]
+        },
+        {
+          "id": "step-47",
+          "title": "Log Out of QuickBooks",
+          "text": "Step 47: Log Out of QuickBooks",
+          "order": 47,
+          "images": [
+            {
+              "filename": "rId55_56042cc30e06.png",
+              "path": "D:\\miro flow\\images\\rId55_56042cc30e06.png",
+              "content_type": "image/png",
+              "sha256": "56042cc30e06a313524505c790a22e6753bd2f59c487be459e7f302f6d0270cb"
+            }
+          ]
+        },
+        {
+          "id": "step-48",
+          "title": "Log In to QuickBooks",
+          "text": "Step 48: Log In to QuickBooks",
+          "order": 48,
+          "images": [
+            {
+              "filename": "rId56_f9bca2d60e1d.png",
+              "path": "D:\\miro flow\\images\\rId56_f9bca2d60e1d.png",
+              "content_type": "image/png",
+              "sha256": "f9bca2d60e1db374e684b2791a5dba0bb2d7f539578af925c074974be4b92245"
+            }
+          ]
+        },
+        {
+          "id": "step-49",
+          "title": "Attempt to View 'Checks Written but Not Cleared' Report (Second Attempt)",
+          "text": "Step 49: Attempt to View 'Checks Written but Not Cleared' Report (Second Attempt)",
+          "order": 49,
+          "images": [
+            {
+              "filename": "rId57_2479a48998b3.png",
+              "path": "D:\\miro flow\\images\\rId57_2479a48998b3.png",
+              "content_type": "image/png",
+              "sha256": "2479a48998b370fa6dddd3cecddd4d5e6eb8b280e33dd0c18a5d5b8b85f8a7f7"
+            }
+          ]
+        },
+        {
+          "id": "step-50",
+          "title": "Log Out of QuickBooks Again",
+          "text": "Step 50: Log Out of QuickBooks Again",
+          "order": 50,
+          "images": [
+            {
+              "filename": "rId58_82442446e946.png",
+              "path": "D:\\miro flow\\images\\rId58_82442446e946.png",
+              "content_type": "image/png",
+              "sha256": "82442446e9469f35945d818895a66742a10d996c64d707571c18547b13226c1f"
+            }
+          ]
+        },
+        {
+          "id": "step-51",
+          "title": "Log In to QuickBooks Again",
+          "text": "Step 51: Log In to QuickBooks Again",
+          "order": 51,
+          "images": [
+            {
+              "filename": "rId59_bc3fcbb2af6a.png",
+              "path": "D:\\miro flow\\images\\rId59_bc3fcbb2af6a.png",
+              "content_type": "image/png",
+              "sha256": "bc3fcbb2af6a7a8957ceb1bf678c4b4afa2ee4448b7683f2625b985dc8d811d3"
+            }
+          ]
+        },
+        {
+          "id": "step-52",
+          "title": "View 'Checks Written but Not Cleared' Report (Successful)",
+          "text": "Step 52: View 'Checks Written but Not Cleared' Report (Successful)",
+          "order": 52,
+          "images": [
+            {
+              "filename": "rId60_5d1b15966a8d.png",
+              "path": "D:\\miro flow\\images\\rId60_5d1b15966a8d.png",
+              "content_type": "image/png",
+              "sha256": "5d1b15966a8dd3fec101bb18c68b18f004f1695b3277bad10831c1274ae7c74a"
+            }
+          ]
+        },
+        {
+          "id": "step-53",
+          "title": "Adjust Report Date Range",
+          "text": "Step 53: Adjust Report Date Range",
+          "order": 53,
+          "images": [
+            {
+              "filename": "rId61_cf707fe2808e.png",
+              "path": "D:\\miro flow\\images\\rId61_cf707fe2808e.png",
+              "content_type": "image/png",
+              "sha256": "cf707fe2808ea7b2b0081e478975640fac3a56349c5fc1afdb7c85f9262866a7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "title": "Section 5: Timeline [40m to 50m]",
+      "order": 6,
+      "body": [
+        "The video begins with a report displayed, showing two entries and filtered for the date '06/05/2024'.",
+        "[Visual Reference Frame]:",
+        "The user clicks on the 'To' date field, opens the calendar, re-selects '06/05/2024', and clicks 'Refresh', but the report remains unchanged.",
+        "[Visual Reference Frame]:",
+        "The user clicks 'Hide Filters' to reveal the active filters and then removes the 'Amount: <= 0' filter by clicking the 'x' icon next to it.",
+        "[Visual Reference Frame]:",
+        "The user removes the 'Account: Multiple accounts' filter by clicking the 'x' icon.",
+        "[Visual Reference Frame]:",
+        "The user removes the 'Date: Custom' filter by clicking the 'x' icon.",
+        "[Visual Reference Frame]:",
+        "The user removes the 'Transaction Type: All Transaction Types' filter by clicking the 'x' icon.",
+        "[Visual Reference Frame]:",
+        "A 'Printing' dialog box appears with a warning about accessing company and financial data. The user clicks 'OK' to acknowledge it.",
+        "[Visual Reference Frame]:",
+        "The user clicks 'Hide Filters' again and removes the 'Transaction Type: All Transaction Types' filter. The 'Printing' dialog box reappears. After a long pause, the user clicks 'OK', and the application closes.",
+        "[Visual Reference Frame]:",
+        "The user re-opens the QuickBooks Enterprise 2024 application from the desktop and logs in by entering their password and clicking 'OK'.",
+        "[Visual Reference Frame]:",
+        "The user navigates to the 'Reports' menu, selects 'Banking Reports', and then clicks on 'Checks' to open the report.",
+        "[Visual Reference Frame]:",
+        "The user repeatedly opens the 'Customize Report' dialog, navigates to the 'Filters' tab, selects 'All accounts' from the 'Account' dropdown, and clicks 'OK'. This action is performed multiple times, with the report updating after each application of the filter.",
+        "[Visual Reference Frame]:"
+      ],
+      "steps": [
+        {
+          "id": "step-54",
+          "title": "Initial Report View and Date Check",
+          "text": "Step 54: Initial Report View and Date Check",
+          "order": 54,
+          "images": [
+            {
+              "filename": "rId62_962a87006c7e.png",
+              "path": "D:\\miro flow\\images\\rId62_962a87006c7e.png",
+              "content_type": "image/png",
+              "sha256": "962a87006c7e3bcf6176252293584c8e6a9ae811a2f02c54a86477f03b8b1b0d"
+            }
+          ]
+        },
+        {
+          "id": "step-55",
+          "title": "Attempt to Refresh Date Filter",
+          "text": "Step 55: Attempt to Refresh Date Filter",
+          "order": 55,
+          "images": [
+            {
+              "filename": "rId63_518be5e19203.png",
+              "path": "D:\\miro flow\\images\\rId63_518be5e19203.png",
+              "content_type": "image/png",
+              "sha256": "518be5e1920342ae54dc0cd141f97213e60697b91d65e40be5758cebb8e1c253"
+            }
+          ]
+        },
+        {
+          "id": "step-56",
+          "title": "Remove 'Amount' Filter",
+          "text": "Step 56: Remove 'Amount' Filter",
+          "order": 56,
+          "images": [
+            {
+              "filename": "rId64_790abc204e37.png",
+              "path": "D:\\miro flow\\images\\rId64_790abc204e37.png",
+              "content_type": "image/png",
+              "sha256": "790abc204e376f86218bc6c6d9a44cb65ea525936f71017b9d2b8c8af63d4a9e"
+            }
+          ]
+        },
+        {
+          "id": "step-57",
+          "title": "Remove 'Multiple Accounts' Filter",
+          "text": "Step 57: Remove 'Multiple Accounts' Filter",
+          "order": 57,
+          "images": [
+            {
+              "filename": "rId65_b83ffa134a17.png",
+              "path": "D:\\miro flow\\images\\rId65_b83ffa134a17.png",
+              "content_type": "image/png",
+              "sha256": "b83ffa134a17ad5ae97522e166806f2c4132e1a16376ffdf4f54739f4466e6ba"
+            }
+          ]
+        },
+        {
+          "id": "step-58",
+          "title": "Remove 'Date' Filter",
+          "text": "Step 58: Remove 'Date' Filter",
+          "order": 58,
+          "images": [
+            {
+              "filename": "rId66_b5f32eadd982.png",
+              "path": "D:\\miro flow\\images\\rId66_b5f32eadd982.png",
+              "content_type": "image/png",
+              "sha256": "b5f32eadd982a37d40116e74d2c518ac8d25b3bc8c55e6e936006cc650a5ef8d"
+            }
+          ]
+        },
+        {
+          "id": "step-59",
+          "title": "Remove 'Transaction Type' Filter",
+          "text": "Step 59: Remove 'Transaction Type' Filter",
+          "order": 59,
+          "images": [
+            {
+              "filename": "rId67_9e282334b33e.png",
+              "path": "D:\\miro flow\\images\\rId67_9e282334b33e.png",
+              "content_type": "image/png",
+              "sha256": "9e282334b33ec1bf4e8c73d788d1c7aa401411b77932f467ffff58c55da4f199"
+            }
+          ]
+        },
+        {
+          "id": "step-60",
+          "title": "Address 'Printing' Warning (First Instance)",
+          "text": "Step 60: Address 'Printing' Warning (First Instance)",
+          "order": 60,
+          "images": [
+            {
+              "filename": "rId68_9c645d6355b6.png",
+              "path": "D:\\miro flow\\images\\rId68_9c645d6355b6.png",
+              "content_type": "image/png",
+              "sha256": "9c645d6355b659de0abca7aa38c30756f0d644bc1ac3e2c72b7926f1cf340c7c"
+            }
+          ]
+        },
+        {
+          "id": "step-61",
+          "title": "Re-attempt Filter Removal and Address Warning (Second Instance)",
+          "text": "Step 61: Re-attempt Filter Removal and Address Warning (Second Instance)",
+          "order": 61,
+          "images": [
+            {
+              "filename": "rId69_8335d06294ab.png",
+              "path": "D:\\miro flow\\images\\rId69_8335d06294ab.png",
+              "content_type": "image/png",
+              "sha256": "8335d06294ab829de5ede6dbeae53d44ee1355a967cd34653c5df8da466ae647"
+            }
+          ]
+        },
+        {
+          "id": "step-62",
+          "title": "Re-launch QuickBooks and Log In",
+          "text": "Step 62: Re-launch QuickBooks and Log In",
+          "order": 62,
+          "images": [
+            {
+              "filename": "rId70_d47259dd9f0a.png",
+              "path": "D:\\miro flow\\images\\rId70_d47259dd9f0a.png",
+              "content_type": "image/png",
+              "sha256": "d47259dd9f0a58279728dd634b87a4045e99440cab5cabb66a24edccb068730b"
+            }
+          ]
+        },
+        {
+          "id": "step-63",
+          "title": "Navigate to Checks Report",
+          "text": "Step 63: Navigate to Checks Report",
+          "order": 63,
+          "images": [
+            {
+              "filename": "rId71_3233c74132e0.png",
+              "path": "D:\\miro flow\\images\\rId71_3233c74132e0.png",
+              "content_type": "image/png",
+              "sha256": "3233c74132e0b2f0bfdeedf9ee122d5fea75de27859296c8e26b2f0a0d975c7e"
+            }
+          ]
+        },
+        {
+          "id": "step-64",
+          "title": "Apply 'All Accounts' Filter (Repeatedly)",
+          "text": "Step 64: Apply 'All Accounts' Filter (Repeatedly)",
+          "order": 64,
+          "images": [
+            {
+              "filename": "rId72_983e7cbbbd38.png",
+              "path": "D:\\miro flow\\images\\rId72_983e7cbbbd38.png",
+              "content_type": "image/png",
+              "sha256": "983e7cbbbd381318b54f25b1e41b5b965ba13a66fc8e9e645eeba780462dfa36"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-7",
+      "title": "Section 6: Timeline [50m to 60m]",
+      "order": 7,
+      "body": [
+        "From the dropdown menu, select the option 'All bank accounts' to filter the report.",
+        "[Visual Reference Frame]:",
+        "Click 'OK' to apply the 'All bank accounts' filter to the report.",
+        "[Visual Reference Frame]:",
+        "Click on 'Memorize Report' to save the current report settings for future use.",
+        "[Visual Reference Frame]:",
+        "In the 'Memorize Report' dialog, choose to 'Replace' the original memorized report with the updated settings.",
+        "[Visual Reference Frame]:",
+        "Click 'OK' in the 'Memorize Report' dialog to finalize saving the report.",
+        "[Visual Reference Frame]:",
+        "Enter 'Dollar Bank Positive Pay' in the description field and click 'Share' to share the report template.",
+        "[Visual Reference Frame]:",
+        "Click 'Close' on the 'Share Template' confirmation window.",
+        "[Visual Reference Frame]:",
+        "Click on the 'Excel' button, select 'Create New Worksheet', and then click 'Export' to transfer the report data into a new Excel workbook.",
+        "[Visual Reference Frame]:",
+        "Right-click on column A in the Excel sheet and select 'Delete' to remove it.",
+        "[Visual Reference Frame]:",
+        "Right-click on column B in the Excel sheet and select 'Delete' to remove it.",
+        "[Visual Reference Frame]:",
+        "Right-click on the blank row (now row 19) in the Excel sheet and select 'Delete' to remove it.",
+        "[Visual Reference Frame]:",
+        "Right-click on the total row at the bottom of the Excel sheet and select 'Delete' to remove it.",
+        "[Visual Reference Frame]:",
+        "Go to 'File' and select 'Save As' to choose a location and name for the Excel file.",
+        "[Visual Reference Frame]:",
+        "Click 'Browse' to navigate to the desired folder to save the Excel file.",
+        "[Visual Reference Frame]:",
+        "Right-click in the public drive, select 'New' -> 'Folder', and name it 'Positive Pay'.",
+        "[Visual Reference Frame]:",
+        "Open the newly created 'Positive Pay' folder, name the file 'Amy Coefler Positive Pay', and click 'Save'.",
+        "[Visual Reference Frame]:",
+        "Click 'OK' on the Microsoft Excel warning dialog that appears after saving.",
+        "[Visual Reference Frame]:",
+        "Change the 'To' date in the report filter to June 22nd to update the displayed data.",
+        "Confirm the next meeting will be held at 1:30 PM on the 12th."
+      ],
+      "steps": [
+        {
+          "id": "step-65",
+          "title": "Select 'All bank accounts'",
+          "text": "Step 65: Select 'All bank accounts'",
+          "order": 65,
+          "images": [
+            {
+              "filename": "rId73_ce397c419c39.png",
+              "path": "D:\\miro flow\\images\\rId73_ce397c419c39.png",
+              "content_type": "image/png",
+              "sha256": "ce397c419c39032d0a6d2387216857e079fb6270a342d563ed635e4b296db7d2"
+            }
+          ]
+        },
+        {
+          "id": "step-66",
+          "title": "Confirm account selection",
+          "text": "Step 66: Confirm account selection",
+          "order": 66,
+          "images": [
+            {
+              "filename": "rId74_096b69ba3341.png",
+              "path": "D:\\miro flow\\images\\rId74_096b69ba3341.png",
+              "content_type": "image/png",
+              "sha256": "096b69ba3341175dc74f50daf88b2b7fca8a1ce379042210d2855dafc69b704d"
+            }
+          ]
+        },
+        {
+          "id": "step-67",
+          "title": "Memorize the report",
+          "text": "Step 67: Memorize the report",
+          "order": 67,
+          "images": [
+            {
+              "filename": "rId75_7b17fe10a36e.png",
+              "path": "D:\\miro flow\\images\\rId75_7b17fe10a36e.png",
+              "content_type": "image/png",
+              "sha256": "7b17fe10a36e67db328503e5b5fc26af5f884479fdf38fdfe3fb55a1d23e1c8f"
+            }
+          ]
+        },
+        {
+          "id": "step-68",
+          "title": "Replace existing memorized report",
+          "text": "Step 68: Replace existing memorized report",
+          "order": 68,
+          "images": [
+            {
+              "filename": "rId76_c75488f4672b.png",
+              "path": "D:\\miro flow\\images\\rId76_c75488f4672b.png",
+              "content_type": "image/png",
+              "sha256": "c75488f4672bb39adeb194df69d7dcc07fe535d814314b434de700de6686bcb2"
+            }
+          ]
+        },
+        {
+          "id": "step-69",
+          "title": "Confirm memorized report details",
+          "text": "Step 69: Confirm memorized report details",
+          "order": 69,
+          "images": [
+            {
+              "filename": "rId77_2f61646c67b0.png",
+              "path": "D:\\miro flow\\images\\rId77_2f61646c67b0.png",
+              "content_type": "image/png",
+              "sha256": "2f61646c67b04c129449c1a0c0b1fb4fa18536b22338340c2eb44b2c195979df"
+            }
+          ]
+        },
+        {
+          "id": "step-70",
+          "title": "Share the report template",
+          "text": "Step 70: Share the report template",
+          "order": 70,
+          "images": [
+            {
+              "filename": "rId78_04c59e7a5018.png",
+              "path": "D:\\miro flow\\images\\rId78_04c59e7a5018.png",
+              "content_type": "image/png",
+              "sha256": "04c59e7a5018b5c29a875c6f0db50060a226c9cb6c132341253f521ed6b9be53"
+            }
+          ]
+        },
+        {
+          "id": "step-71",
+          "title": "Close share template confirmation",
+          "text": "Step 71: Close share template confirmation",
+          "order": 71,
+          "images": [
+            {
+              "filename": "rId79_b345e944171b.png",
+              "path": "D:\\miro flow\\images\\rId79_b345e944171b.png",
+              "content_type": "image/png",
+              "sha256": "b345e944171bb1e06201b7e0fc7460116dd9b4277ae2143b5b8d70bc541e1bbc"
+            }
+          ]
+        },
+        {
+          "id": "step-72",
+          "title": "Export report to Excel",
+          "text": "Step 72: Export report to Excel",
+          "order": 72,
+          "images": [
+            {
+              "filename": "rId80_4119b9d4053a.png",
+              "path": "D:\\miro flow\\images\\rId80_4119b9d4053a.png",
+              "content_type": "image/png",
+              "sha256": "4119b9d4053a1ca44161f989844402be06e71de090aa67077b4be9ff2295dbde"
+            }
+          ]
+        },
+        {
+          "id": "step-73",
+          "title": "Delete column A in Excel",
+          "text": "Step 73: Delete column A in Excel",
+          "order": 73,
+          "images": [
+            {
+              "filename": "rId81_9736c28a724a.png",
+              "path": "D:\\miro flow\\images\\rId81_9736c28a724a.png",
+              "content_type": "image/png",
+              "sha256": "9736c28a724a2dc5cab4fce6031abfd7143acf7c70b42baf61c19b9f7b7b65fd"
+            }
+          ]
+        },
+        {
+          "id": "step-74",
+          "title": "Delete column B in Excel",
+          "text": "Step 74: Delete column B in Excel",
+          "order": 74,
+          "images": [
+            {
+              "filename": "rId82_e06d3ba8a199.png",
+              "path": "D:\\miro flow\\images\\rId82_e06d3ba8a199.png",
+              "content_type": "image/png",
+              "sha256": "e06d3ba8a199164cb303cb09f16122d38bfb7711fa2c513ae7a84973baa1ce50"
+            }
+          ]
+        },
+        {
+          "id": "step-75",
+          "title": "Delete blank row in Excel",
+          "text": "Step 75: Delete blank row in Excel",
+          "order": 75,
+          "images": [
+            {
+              "filename": "rId83_97ff0883d054.png",
+              "path": "D:\\miro flow\\images\\rId83_97ff0883d054.png",
+              "content_type": "image/png",
+              "sha256": "97ff0883d05454e843628effddb8e73763996d23f24257960bd3b87b9b52824e"
+            }
+          ]
+        },
+        {
+          "id": "step-76",
+          "title": "Delete total row in Excel",
+          "text": "Step 76: Delete total row in Excel",
+          "order": 76,
+          "images": [
+            {
+              "filename": "rId84_f0e5fee15740.png",
+              "path": "D:\\miro flow\\images\\rId84_f0e5fee15740.png",
+              "content_type": "image/png",
+              "sha256": "f0e5fee157400c6bdc75a2cf4060f31e4e521fcd83f9f33c7ae90f3289ef9c04"
+            }
+          ]
+        },
+        {
+          "id": "step-77",
+          "title": "Initiate 'Save As' for Excel file",
+          "text": "Step 77: Initiate 'Save As' for Excel file",
+          "order": 77,
+          "images": [
+            {
+              "filename": "rId85_e34df9f9c567.png",
+              "path": "D:\\miro flow\\images\\rId85_e34df9f9c567.png",
+              "content_type": "image/png",
+              "sha256": "e34df9f9c56761e18a8d282229f488438eb6e4ff1514c56c19f8e039362bf33c"
+            }
+          ]
+        },
+        {
+          "id": "step-78",
+          "title": "Browse for save location",
+          "text": "Step 78: Browse for save location",
+          "order": 78,
+          "images": [
+            {
+              "filename": "rId86_7690c029d99e.png",
+              "path": "D:\\miro flow\\images\\rId86_7690c029d99e.png",
+              "content_type": "image/png",
+              "sha256": "7690c029d99e8cc716518059d9bb35cfd26ce204197c781d1d1914e5cb9f4b20"
+            }
+          ]
+        },
+        {
+          "id": "step-79",
+          "title": "Create new 'Positive Pay' folder",
+          "text": "Step 79: Create new 'Positive Pay' folder",
+          "order": 79,
+          "images": [
+            {
+              "filename": "rId87_807564bb23b4.png",
+              "path": "D:\\miro flow\\images\\rId87_807564bb23b4.png",
+              "content_type": "image/png",
+              "sha256": "807564bb23b49365a16b50a12db3815fafaff625dbcd59ee9b61d910815e0529"
+            }
+          ]
+        },
+        {
+          "id": "step-80",
+          "title": "Save Excel file with name",
+          "text": "Step 80: Save Excel file with name",
+          "order": 80,
+          "images": [
+            {
+              "filename": "rId88_5a37bf1fddd7.png",
+              "path": "D:\\miro flow\\images\\rId88_5a37bf1fddd7.png",
+              "content_type": "image/png",
+              "sha256": "5a37bf1fddd715cca556f241057ff30a5ccd8d7eb6d757347377ea30f06ac43e"
+            }
+          ]
+        },
+        {
+          "id": "step-81",
+          "title": "Confirm Excel save warning",
+          "text": "Step 81: Confirm Excel save warning",
+          "order": 81,
+          "images": [
+            {
+              "filename": "rId89_fdf5a583e2d8.png",
+              "path": "D:\\miro flow\\images\\rId89_fdf5a583e2d8.png",
+              "content_type": "image/png",
+              "sha256": "fdf5a583e2d84e3242e0bd17615d1f2d3da823d189b1f3e91ab8617461903529"
+            }
+          ]
+        },
+        {
+          "id": "step-82",
+          "title": "Adjust report date filter",
+          "text": "Step 82: Adjust report date filter",
+          "order": 82,
+          "images": []
+        },
+        {
+          "id": "step-83",
+          "title": "Confirm next meeting time",
+          "text": "Step 83: Confirm next meeting time",
+          "order": 83,
+          "images": []
+        }
+      ]
+    }
+  ],
+  "images": {
+    "rId9": {
+      "filename": "rId9_88e8db3029e3.png",
+      "path": "D:\\miro flow\\images\\rId9_88e8db3029e3.png",
+      "content_type": "image/png",
+      "sha256": "88e8db3029e323f5c44ed0e43d4276e2ac1f303080137ed2c769c028a65d13f1"
+    },
+    "rId10": {
+      "filename": "rId10_11418021b177.png",
+      "path": "D:\\miro flow\\images\\rId10_11418021b177.png",
+      "content_type": "image/png",
+      "sha256": "11418021b1773e59ece0c05f9c928833cbe8184d5a58d4987f57cc9f4c661212"
+    },
+    "rId11": {
+      "filename": "rId11_c93483b37678.png",
+      "path": "D:\\miro flow\\images\\rId11_c93483b37678.png",
+      "content_type": "image/png",
+      "sha256": "c93483b3767807165abaa034dd6eb752211d9ab7758cc848359f6e2d8faefcd4"
+    },
+    "rId12": {
+      "filename": "rId12_329b4efbce15.png",
+      "path": "D:\\miro flow\\images\\rId12_329b4efbce15.png",
+      "content_type": "image/png",
+      "sha256": "329b4efbce15c8d5fef7db64b8ee25660e9ddc309a300029d7f15f22f586e27a"
+    },
+    "rId13": {
+      "filename": "rId13_9c27103385a5.png",
+      "path": "D:\\miro flow\\images\\rId13_9c27103385a5.png",
+      "content_type": "image/png",
+      "sha256": "9c27103385a5d2498357addec6235fe4b0c3c3062721fc9dc12ba975210961f3"
+    },
+    "rId14": {
+      "filename": "rId14_33f9d32198c0.png",
+      "path": "D:\\miro flow\\images\\rId14_33f9d32198c0.png",
+      "content_type": "image/png",
+      "sha256": "33f9d32198c0cb9048321428da3631927269d3218b033f485bcf203ac635f9a0"
+    },
+    "rId15": {
+      "filename": "rId15_d81ccaaebcd0.png",
+      "path": "D:\\miro flow\\images\\rId15_d81ccaaebcd0.png",
+      "content_type": "image/png",
+      "sha256": "d81ccaaebcd0d6e1a32dd6fc7b0b69b49f614d9c47b2d411798b6ecded068e54"
+    },
+    "rId16": {
+      "filename": "rId16_9d16ad214bdb.png",
+      "path": "D:\\miro flow\\images\\rId16_9d16ad214bdb.png",
+      "content_type": "image/png",
+      "sha256": "9d16ad214bdb8ba7871c20088f4183b068325ebb4724ab53e4b1b56a6f96a38b"
+    },
+    "rId17": {
+      "filename": "rId17_62d822376004.png",
+      "path": "D:\\miro flow\\images\\rId17_62d822376004.png",
+      "content_type": "image/png",
+      "sha256": "62d8223760043d466f63e04db6974a298e60308c45a154e6590d91f963a0bd84"
+    },
+    "rId18": {
+      "filename": "rId18_755dd74da0a2.png",
+      "path": "D:\\miro flow\\images\\rId18_755dd74da0a2.png",
+      "content_type": "image/png",
+      "sha256": "755dd74da0a2946bcdcc1fb791562a9d07b09cf40ad8614a9b15d4d3146df365"
+    },
+    "rId19": {
+      "filename": "rId19_335f59169bd0.png",
+      "path": "D:\\miro flow\\images\\rId19_335f59169bd0.png",
+      "content_type": "image/png",
+      "sha256": "335f59169bd05b4756387830bba54e09947b616df36ed621aae0ddf486cc5884"
+    },
+    "rId20": {
+      "filename": "rId20_96500fc43799.png",
+      "path": "D:\\miro flow\\images\\rId20_96500fc43799.png",
+      "content_type": "image/png",
+      "sha256": "96500fc437990e6003c83ed2d0541c4e5a4281166a78a7c04dfb6f4b8b23874d"
+    },
+    "rId21": {
+      "filename": "rId21_31eef4236f7e.png",
+      "path": "D:\\miro flow\\images\\rId21_31eef4236f7e.png",
+      "content_type": "image/png",
+      "sha256": "31eef4236f7e2a42e00a3d16c2b782b1d62a4d2314c387f3710cea9eb31973fe"
+    },
+    "rId22": {
+      "filename": "rId22_9d08f6176a7a.png",
+      "path": "D:\\miro flow\\images\\rId22_9d08f6176a7a.png",
+      "content_type": "image/png",
+      "sha256": "9d08f6176a7a8fb4bcef241ba61f123fe93854f222eb970ff7ee40a915c3d35b"
+    },
+    "rId23": {
+      "filename": "rId23_df2b1152a186.png",
+      "path": "D:\\miro flow\\images\\rId23_df2b1152a186.png",
+      "content_type": "image/png",
+      "sha256": "df2b1152a186a41eb20dd067d447fb2cd56cec31808b996d00421d9e1ec099d9"
+    },
+    "rId24": {
+      "filename": "rId24_9eb95d21581e.png",
+      "path": "D:\\miro flow\\images\\rId24_9eb95d21581e.png",
+      "content_type": "image/png",
+      "sha256": "9eb95d21581e1d2b3482cbd4800b412a93b113adf0f45a359d557ab3efe53481"
+    },
+    "rId25": {
+      "filename": "rId25_ae08f1b2d0cd.png",
+      "path": "D:\\miro flow\\images\\rId25_ae08f1b2d0cd.png",
+      "content_type": "image/png",
+      "sha256": "ae08f1b2d0cdc1bb7ef7be840763428bd9591a1f99bdd2ffeb49e6bfac936059"
+    },
+    "rId26": {
+      "filename": "rId26_95aaa268a4d5.png",
+      "path": "D:\\miro flow\\images\\rId26_95aaa268a4d5.png",
+      "content_type": "image/png",
+      "sha256": "95aaa268a4d5a4f82234e0ac38fcb19219016c340ca587b03029863d60a195fe"
+    },
+    "rId27": {
+      "filename": "rId27_a221e2b80a8c.png",
+      "path": "D:\\miro flow\\images\\rId27_a221e2b80a8c.png",
+      "content_type": "image/png",
+      "sha256": "a221e2b80a8c00bfb36941b29bdb71770937375131f2e757cc9642f682edb311"
+    },
+    "rId28": {
+      "filename": "rId28_31eabbe69ba8.png",
+      "path": "D:\\miro flow\\images\\rId28_31eabbe69ba8.png",
+      "content_type": "image/png",
+      "sha256": "31eabbe69ba8bc597bb243cb3bda79287f8ec34635676d86d79f53c71c6dfc57"
+    },
+    "rId29": {
+      "filename": "rId29_043c5ea14192.png",
+      "path": "D:\\miro flow\\images\\rId29_043c5ea14192.png",
+      "content_type": "image/png",
+      "sha256": "043c5ea14192ccc86e6cc3a3e356009791422ad06940ba9d04bb0528feaf29bf"
+    },
+    "rId30": {
+      "filename": "rId30_fe4fbe40a5c5.png",
+      "path": "D:\\miro flow\\images\\rId30_fe4fbe40a5c5.png",
+      "content_type": "image/png",
+      "sha256": "fe4fbe40a5c594e48456315f7a6dc934b9fd84123dc971c5e488ff351d18be27"
+    },
+    "rId31": {
+      "filename": "rId31_1720fc2f088d.png",
+      "path": "D:\\miro flow\\images\\rId31_1720fc2f088d.png",
+      "content_type": "image/png",
+      "sha256": "1720fc2f088d539d47e525dec99aa6dc82cc783e19fa502aff3236b805718c6c"
+    },
+    "rId32": {
+      "filename": "rId32_f05505955e71.png",
+      "path": "D:\\miro flow\\images\\rId32_f05505955e71.png",
+      "content_type": "image/png",
+      "sha256": "f05505955e71c740e63b1ff0d189d5e47a7f347233530de1afcb4847dee761f7"
+    },
+    "rId33": {
+      "filename": "rId33_b04bd6c276ce.png",
+      "path": "D:\\miro flow\\images\\rId33_b04bd6c276ce.png",
+      "content_type": "image/png",
+      "sha256": "b04bd6c276ce312f1d47f07a8034588b25a5a61950c3f9f71ca5ca2d094b80ef"
+    },
+    "rId34": {
+      "filename": "rId34_a1c9cccf22d8.png",
+      "path": "D:\\miro flow\\images\\rId34_a1c9cccf22d8.png",
+      "content_type": "image/png",
+      "sha256": "a1c9cccf22d820b8e566612bf0621ef40190f47261583d3d8cf706815b78fd72"
+    },
+    "rId35": {
+      "filename": "rId35_c71b96521014.png",
+      "path": "D:\\miro flow\\images\\rId35_c71b96521014.png",
+      "content_type": "image/png",
+      "sha256": "c71b9652101422aefcd0cd5dd3d5a64f054965417f8787eb648606a59b1980de"
+    },
+    "rId36": {
+      "filename": "rId36_96e559220046.png",
+      "path": "D:\\miro flow\\images\\rId36_96e559220046.png",
+      "content_type": "image/png",
+      "sha256": "96e55922004627b103f153f5ecfa60e7be0d251b6df545ca46fb23a1c31376dc"
+    },
+    "rId37": {
+      "filename": "rId37_3071e8db081b.png",
+      "path": "D:\\miro flow\\images\\rId37_3071e8db081b.png",
+      "content_type": "image/png",
+      "sha256": "3071e8db081b640c570b2cc21aa1a6c36c29070ce60800c9ad3b82ec97cb92ad"
+    },
+    "rId38": {
+      "filename": "rId38_b9451c4e396e.png",
+      "path": "D:\\miro flow\\images\\rId38_b9451c4e396e.png",
+      "content_type": "image/png",
+      "sha256": "b9451c4e396ee2294e398a3897f647de4fdc2a6b1ad1ccefbf3c5cb55a4c19ea"
+    },
+    "rId39": {
+      "filename": "rId39_4b891f4e71b0.png",
+      "path": "D:\\miro flow\\images\\rId39_4b891f4e71b0.png",
+      "content_type": "image/png",
+      "sha256": "4b891f4e71b062429ab635f949252dbe117e340526f5f9cb901eec1515020501"
+    },
+    "rId40": {
+      "filename": "rId40_4b728fc584de.png",
+      "path": "D:\\miro flow\\images\\rId40_4b728fc584de.png",
+      "content_type": "image/png",
+      "sha256": "4b728fc584defb74ad8201a2353c08226a63895c2ffcac00cf96afbb06b818d6"
+    },
+    "rId41": {
+      "filename": "rId41_db395ee39d15.png",
+      "path": "D:\\miro flow\\images\\rId41_db395ee39d15.png",
+      "content_type": "image/png",
+      "sha256": "db395ee39d150556171c79bc31383aa88824b735d4c4f0f0501c5cced3d26f1b"
+    },
+    "rId42": {
+      "filename": "rId42_6f1de6344e80.png",
+      "path": "D:\\miro flow\\images\\rId42_6f1de6344e80.png",
+      "content_type": "image/png",
+      "sha256": "6f1de6344e80480f9b582a22e650b79c8fe27e78e3c9211af45dc5881e37c192"
+    },
+    "rId43": {
+      "filename": "rId43_d8ea31285724.png",
+      "path": "D:\\miro flow\\images\\rId43_d8ea31285724.png",
+      "content_type": "image/png",
+      "sha256": "d8ea312857244617ca1ad9d477d54ba608dc04e7341ea19b41e4e348710a1577"
+    },
+    "rId44": {
+      "filename": "rId44_336042f40288.png",
+      "path": "D:\\miro flow\\images\\rId44_336042f40288.png",
+      "content_type": "image/png",
+      "sha256": "336042f4028836cc9a973b92c5a0595faf3923d1a4de436f24a45e0bd48e08b0"
+    },
+    "rId45": {
+      "filename": "rId45_10ec7e4944e1.png",
+      "path": "D:\\miro flow\\images\\rId45_10ec7e4944e1.png",
+      "content_type": "image/png",
+      "sha256": "10ec7e4944e1469aec6f37cc65aed8e748765203fe2bd690dd1f845a0e3709be"
+    },
+    "rId46": {
+      "filename": "rId46_eeb79909cda3.png",
+      "path": "D:\\miro flow\\images\\rId46_eeb79909cda3.png",
+      "content_type": "image/png",
+      "sha256": "eeb79909cda3649a95969e4ced540fa016cee9d005b979a024c6b177e221dd01"
+    },
+    "rId47": {
+      "filename": "rId47_32e199c73615.png",
+      "path": "D:\\miro flow\\images\\rId47_32e199c73615.png",
+      "content_type": "image/png",
+      "sha256": "32e199c73615bd445310850980d436a01228769ad2ef406b99d666a82aa12270"
+    },
+    "rId48": {
+      "filename": "rId48_f199dff58072.png",
+      "path": "D:\\miro flow\\images\\rId48_f199dff58072.png",
+      "content_type": "image/png",
+      "sha256": "f199dff58072fbd3747780da7797d8a901a4e651bfa941447a52132a6f423898"
+    },
+    "rId49": {
+      "filename": "rId49_44eff13934f5.png",
+      "path": "D:\\miro flow\\images\\rId49_44eff13934f5.png",
+      "content_type": "image/png",
+      "sha256": "44eff13934f57b331877394f30c6b43bd1159824e70841a2b389bf7b4d53b5af"
+    },
+    "rId50": {
+      "filename": "rId50_6d635ac4997d.png",
+      "path": "D:\\miro flow\\images\\rId50_6d635ac4997d.png",
+      "content_type": "image/png",
+      "sha256": "6d635ac4997d2a575b7636e3d7ef081fdf042efabb1b9ff032577140752346ab"
+    },
+    "rId51": {
+      "filename": "rId51_4d4b3cae9a4e.png",
+      "path": "D:\\miro flow\\images\\rId51_4d4b3cae9a4e.png",
+      "content_type": "image/png",
+      "sha256": "4d4b3cae9a4e308d3754cf4b377c145687f54fcea489db0bc0c3688d9b6acd5d"
+    },
+    "rId52": {
+      "filename": "rId52_5bec69d8b10c.png",
+      "path": "D:\\miro flow\\images\\rId52_5bec69d8b10c.png",
+      "content_type": "image/png",
+      "sha256": "5bec69d8b10c615901c076bc5119c08f0a70a77e6c12e98411e9cadd3946c9f1"
+    },
+    "rId53": {
+      "filename": "rId53_36bb4aa99e44.png",
+      "path": "D:\\miro flow\\images\\rId53_36bb4aa99e44.png",
+      "content_type": "image/png",
+      "sha256": "36bb4aa99e44a8f8207fc19ebce6f9bdfd9993ff74519ec68c7e603143db9045"
+    },
+    "rId54": {
+      "filename": "rId54_fa10dccee846.png",
+      "path": "D:\\miro flow\\images\\rId54_fa10dccee846.png",
+      "content_type": "image/png",
+      "sha256": "fa10dccee8461acd40e98fb5d53804c07320d1aadbb8118a169606bca210e6df"
+    },
+    "rId55": {
+      "filename": "rId55_56042cc30e06.png",
+      "path": "D:\\miro flow\\images\\rId55_56042cc30e06.png",
+      "content_type": "image/png",
+      "sha256": "56042cc30e06a313524505c790a22e6753bd2f59c487be459e7f302f6d0270cb"
+    },
+    "rId56": {
+      "filename": "rId56_f9bca2d60e1d.png",
+      "path": "D:\\miro flow\\images\\rId56_f9bca2d60e1d.png",
+      "content_type": "image/png",
+      "sha256": "f9bca2d60e1db374e684b2791a5dba0bb2d7f539578af925c074974be4b92245"
+    },
+    "rId57": {
+      "filename": "rId57_2479a48998b3.png",
+      "path": "D:\\miro flow\\images\\rId57_2479a48998b3.png",
+      "content_type": "image/png",
+      "sha256": "2479a48998b370fa6dddd3cecddd4d5e6eb8b280e33dd0c18a5d5b8b85f8a7f7"
+    },
+    "rId58": {
+      "filename": "rId58_82442446e946.png",
+      "path": "D:\\miro flow\\images\\rId58_82442446e946.png",
+      "content_type": "image/png",
+      "sha256": "82442446e9469f35945d818895a66742a10d996c64d707571c18547b13226c1f"
+    },
+    "rId59": {
+      "filename": "rId59_bc3fcbb2af6a.png",
+      "path": "D:\\miro flow\\images\\rId59_bc3fcbb2af6a.png",
+      "content_type": "image/png",
+      "sha256": "bc3fcbb2af6a7a8957ceb1bf678c4b4afa2ee4448b7683f2625b985dc8d811d3"
+    },
+    "rId60": {
+      "filename": "rId60_5d1b15966a8d.png",
+      "path": "D:\\miro flow\\images\\rId60_5d1b15966a8d.png",
+      "content_type": "image/png",
+      "sha256": "5d1b15966a8dd3fec101bb18c68b18f004f1695b3277bad10831c1274ae7c74a"
+    },
+    "rId61": {
+      "filename": "rId61_cf707fe2808e.png",
+      "path": "D:\\miro flow\\images\\rId61_cf707fe2808e.png",
+      "content_type": "image/png",
+      "sha256": "cf707fe2808ea7b2b0081e478975640fac3a56349c5fc1afdb7c85f9262866a7"
+    },
+    "rId62": {
+      "filename": "rId62_962a87006c7e.png",
+      "path": "D:\\miro flow\\images\\rId62_962a87006c7e.png",
+      "content_type": "image/png",
+      "sha256": "962a87006c7e3bcf6176252293584c8e6a9ae811a2f02c54a86477f03b8b1b0d"
+    },
+    "rId63": {
+      "filename": "rId63_518be5e19203.png",
+      "path": "D:\\miro flow\\images\\rId63_518be5e19203.png",
+      "content_type": "image/png",
+      "sha256": "518be5e1920342ae54dc0cd141f97213e60697b91d65e40be5758cebb8e1c253"
+    },
+    "rId64": {
+      "filename": "rId64_790abc204e37.png",
+      "path": "D:\\miro flow\\images\\rId64_790abc204e37.png",
+      "content_type": "image/png",
+      "sha256": "790abc204e376f86218bc6c6d9a44cb65ea525936f71017b9d2b8c8af63d4a9e"
+    },
+    "rId65": {
+      "filename": "rId65_b83ffa134a17.png",
+      "path": "D:\\miro flow\\images\\rId65_b83ffa134a17.png",
+      "content_type": "image/png",
+      "sha256": "b83ffa134a17ad5ae97522e166806f2c4132e1a16376ffdf4f54739f4466e6ba"
+    },
+    "rId66": {
+      "filename": "rId66_b5f32eadd982.png",
+      "path": "D:\\miro flow\\images\\rId66_b5f32eadd982.png",
+      "content_type": "image/png",
+      "sha256": "b5f32eadd982a37d40116e74d2c518ac8d25b3bc8c55e6e936006cc650a5ef8d"
+    },
+    "rId67": {
+      "filename": "rId67_9e282334b33e.png",
+      "path": "D:\\miro flow\\images\\rId67_9e282334b33e.png",
+      "content_type": "image/png",
+      "sha256": "9e282334b33ec1bf4e8c73d788d1c7aa401411b77932f467ffff58c55da4f199"
+    },
+    "rId68": {
+      "filename": "rId68_9c645d6355b6.png",
+      "path": "D:\\miro flow\\images\\rId68_9c645d6355b6.png",
+      "content_type": "image/png",
+      "sha256": "9c645d6355b659de0abca7aa38c30756f0d644bc1ac3e2c72b7926f1cf340c7c"
+    },
+    "rId69": {
+      "filename": "rId69_8335d06294ab.png",
+      "path": "D:\\miro flow\\images\\rId69_8335d06294ab.png",
+      "content_type": "image/png",
+      "sha256": "8335d06294ab829de5ede6dbeae53d44ee1355a967cd34653c5df8da466ae647"
+    },
+    "rId70": {
+      "filename": "rId70_d47259dd9f0a.png",
+      "path": "D:\\miro flow\\images\\rId70_d47259dd9f0a.png",
+      "content_type": "image/png",
+      "sha256": "d47259dd9f0a58279728dd634b87a4045e99440cab5cabb66a24edccb068730b"
+    },
+    "rId71": {
+      "filename": "rId71_3233c74132e0.png",
+      "path": "D:\\miro flow\\images\\rId71_3233c74132e0.png",
+      "content_type": "image/png",
+      "sha256": "3233c74132e0b2f0bfdeedf9ee122d5fea75de27859296c8e26b2f0a0d975c7e"
+    },
+    "rId72": {
+      "filename": "rId72_983e7cbbbd38.png",
+      "path": "D:\\miro flow\\images\\rId72_983e7cbbbd38.png",
+      "content_type": "image/png",
+      "sha256": "983e7cbbbd381318b54f25b1e41b5b965ba13a66fc8e9e645eeba780462dfa36"
+    },
+    "rId73": {
+      "filename": "rId73_ce397c419c39.png",
+      "path": "D:\\miro flow\\images\\rId73_ce397c419c39.png",
+      "content_type": "image/png",
+      "sha256": "ce397c419c39032d0a6d2387216857e079fb6270a342d563ed635e4b296db7d2"
+    },
+    "rId74": {
+      "filename": "rId74_096b69ba3341.png",
+      "path": "D:\\miro flow\\images\\rId74_096b69ba3341.png",
+      "content_type": "image/png",
+      "sha256": "096b69ba3341175dc74f50daf88b2b7fca8a1ce379042210d2855dafc69b704d"
+    },
+    "rId75": {
+      "filename": "rId75_7b17fe10a36e.png",
+      "path": "D:\\miro flow\\images\\rId75_7b17fe10a36e.png",
+      "content_type": "image/png",
+      "sha256": "7b17fe10a36e67db328503e5b5fc26af5f884479fdf38fdfe3fb55a1d23e1c8f"
+    },
+    "rId76": {
+      "filename": "rId76_c75488f4672b.png",
+      "path": "D:\\miro flow\\images\\rId76_c75488f4672b.png",
+      "content_type": "image/png",
+      "sha256": "c75488f4672bb39adeb194df69d7dcc07fe535d814314b434de700de6686bcb2"
+    },
+    "rId77": {
+      "filename": "rId77_2f61646c67b0.png",
+      "path": "D:\\miro flow\\images\\rId77_2f61646c67b0.png",
+      "content_type": "image/png",
+      "sha256": "2f61646c67b04c129449c1a0c0b1fb4fa18536b22338340c2eb44b2c195979df"
+    },
+    "rId78": {
+      "filename": "rId78_04c59e7a5018.png",
+      "path": "D:\\miro flow\\images\\rId78_04c59e7a5018.png",
+      "content_type": "image/png",
+      "sha256": "04c59e7a5018b5c29a875c6f0db50060a226c9cb6c132341253f521ed6b9be53"
+    },
+    "rId79": {
+      "filename": "rId79_b345e944171b.png",
+      "path": "D:\\miro flow\\images\\rId79_b345e944171b.png",
+      "content_type": "image/png",
+      "sha256": "b345e944171bb1e06201b7e0fc7460116dd9b4277ae2143b5b8d70bc541e1bbc"
+    },
+    "rId80": {
+      "filename": "rId80_4119b9d4053a.png",
+      "path": "D:\\miro flow\\images\\rId80_4119b9d4053a.png",
+      "content_type": "image/png",
+      "sha256": "4119b9d4053a1ca44161f989844402be06e71de090aa67077b4be9ff2295dbde"
+    },
+    "rId81": {
+      "filename": "rId81_9736c28a724a.png",
+      "path": "D:\\miro flow\\images\\rId81_9736c28a724a.png",
+      "content_type": "image/png",
+      "sha256": "9736c28a724a2dc5cab4fce6031abfd7143acf7c70b42baf61c19b9f7b7b65fd"
+    },
+    "rId82": {
+      "filename": "rId82_e06d3ba8a199.png",
+      "path": "D:\\miro flow\\images\\rId82_e06d3ba8a199.png",
+      "content_type": "image/png",
+      "sha256": "e06d3ba8a199164cb303cb09f16122d38bfb7711fa2c513ae7a84973baa1ce50"
+    },
+    "rId83": {
+      "filename": "rId83_97ff0883d054.png",
+      "path": "D:\\miro flow\\images\\rId83_97ff0883d054.png",
+      "content_type": "image/png",
+      "sha256": "97ff0883d05454e843628effddb8e73763996d23f24257960bd3b87b9b52824e"
+    },
+    "rId84": {
+      "filename": "rId84_f0e5fee15740.png",
+      "path": "D:\\miro flow\\images\\rId84_f0e5fee15740.png",
+      "content_type": "image/png",
+      "sha256": "f0e5fee157400c6bdc75a2cf4060f31e4e521fcd83f9f33c7ae90f3289ef9c04"
+    },
+    "rId85": {
+      "filename": "rId85_e34df9f9c567.png",
+      "path": "D:\\miro flow\\images\\rId85_e34df9f9c567.png",
+      "content_type": "image/png",
+      "sha256": "e34df9f9c56761e18a8d282229f488438eb6e4ff1514c56c19f8e039362bf33c"
+    },
+    "rId86": {
+      "filename": "rId86_7690c029d99e.png",
+      "path": "D:\\miro flow\\images\\rId86_7690c029d99e.png",
+      "content_type": "image/png",
+      "sha256": "7690c029d99e8cc716518059d9bb35cfd26ce204197c781d1d1914e5cb9f4b20"
+    },
+    "rId87": {
+      "filename": "rId87_807564bb23b4.png",
+      "path": "D:\\miro flow\\images\\rId87_807564bb23b4.png",
+      "content_type": "image/png",
+      "sha256": "807564bb23b49365a16b50a12db3815fafaff625dbcd59ee9b61d910815e0529"
+    },
+    "rId88": {
+      "filename": "rId88_5a37bf1fddd7.png",
+      "path": "D:\\miro flow\\images\\rId88_5a37bf1fddd7.png",
+      "content_type": "image/png",
+      "sha256": "5a37bf1fddd715cca556f241057ff30a5ccd8d7eb6d757347377ea30f06ac43e"
+    },
+    "rId89": {
+      "filename": "rId89_fdf5a583e2d8.png",
+      "path": "D:\\miro flow\\images\\rId89_fdf5a583e2d8.png",
+      "content_type": "image/png",
+      "sha256": "fdf5a583e2d84e3242e0bd17615d1f2d3da823d189b1f3e91ab8617461903529"
+    }
+  }
+}
